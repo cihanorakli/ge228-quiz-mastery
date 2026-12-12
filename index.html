@@ -68,16 +68,19 @@
                     </div>
                 </div>
                 <div id="engr400-grid" class="course-grid">
-                    <h3 class="grid-section-title">Çıkmış Sorular</h3>
+                    <h3 class="grid-section-title">Vize Sınavı</h3>
                     <div class="selection-grid">
-                        <button id="engr400-past-exam-btn" class="btn btn-category btn-full" data-mode="source" data-source-type="past_exam" disabled>Çıkmış Sorular (27 Soru)</button>
+                        <button class="btn btn-category" data-mode="source" data-exam="midterm" data-source-type="past_exam">Çıkmış Vize Soruları <span class="question-count"></span></button>
+                        <button class="btn btn-category" data-mode="source" data-exam="midterm" data-source-type="ai_authored">Ders Notundan Üretilen Sorular <span class="question-count"></span></button>
+                        <button class="btn btn-primary btn-full" data-mode="mixed" data-exam="midterm">Vize Karışık <span class="question-count"></span></button>
                     </div>
-                    <h3 class="grid-section-title">Ders Notundan Üretilen Sorular</h3>
-                    <div class="selection-grid">
-                        <button id="engr400-ai-btn" class="btn btn-category btn-full" data-mode="source" data-source-type="ai_authored" disabled>Ders Notundan Üretilen Sorular (40 Soru)</button>
-                        <button id="engr400-start-btn" class="btn btn-primary btn-full" data-mode="mixed" disabled>Hepsi Karışık (67 Soru)</button>
+                    <h3 class="grid-section-title">Çıkmış Final Soruları</h3>
+                    <div class="selection-grid final-selection-grid">
+                        <button class="btn btn-category" data-mode="session" data-exam="final" data-exam-session="12.06.2025">12.06.2025 <span class="question-count"></span></button>
+                        <button class="btn btn-category" data-mode="session" data-exam="final" data-exam-session="08.01.2025">08.01.2025 <span class="question-count"></span></button>
+                        <button class="btn btn-category" data-mode="session" data-exam="final" data-exam-session="12.06.2024">12.06.2024 <span class="question-count"></span></button>
+                        <button class="btn btn-primary btn-full" data-mode="mixed" data-exam="final">Final Karışık <span class="question-count"></span></button>
                     </div>
-                    <p id="engr400-status" class="course-status">Sorular yakında eklenecek.</p>
                 </div>
             </div>
         </section>
@@ -97,9 +100,14 @@
 
             <div class="glass-card quiz-card">
                 <div id="question-container">
+                    <p id="question-source" class="question-source" hidden></p>
                     <h2 id="question-text">Soru yükleniyor...</h2>
                     <div id="options-container" class="options-grid">
                         <!-- Options will be injected here -->
+                    </div>
+                    <div id="answer-feedback" class="answer-feedback" role="status" hidden>
+                        <p id="answer-explanation"></p>
+                        <p id="answer-note-pages" class="question-source"></p>
                     </div>
                     <button id="next-btn" class="btn btn-primary" style="display: none; margin-top: 32px;">Sonraki Soru</button>
                 </div>

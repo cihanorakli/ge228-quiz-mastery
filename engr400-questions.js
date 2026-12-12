@@ -804,6 +804,746 @@ const engr400QuestionsData =
     "answer": 0,
     "hint": "Notta mühendisin riskleri ve yeni standartları dürüstçe bildirmesi, ek testleri önermesi, finansal kararları yönetime bırakması bekleniyor.",
     "origin": "ai_authored"
+  },
+  // Final soruları: ENGR400_Tum_Cikmis_Final_Sorulari_ve_Cevaplari.pdf
+  // 12.06.2025
+  {
+    "question": "Which one is not one of the problems of the safety and the risk definitions?",
+    "options": [
+      "Non-existence of the absolute safety",
+      "Relativity of the related concepts",
+      "Cost of safety improvements",
+      "Non-existence of a degree of safety which satisfies everybody"
+    ],
+    "answer": 2,
+    "hint": "Maliyet güvenli tasarımın konusudur; diğer üçü güvenlik tanımındaki sorunlardır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 1,
+    "notePages": "39, 42"
+  },
+  {
+    "question": "Choose the main theme of our discussion about L-1011 airplanes.",
+    "options": [
+      "Corporate responsibility",
+      "Ethics education",
+      "Deceptive acts",
+      "Safety and risk in design"
+    ],
+    "answer": 3,
+    "hint": "Karmaşık kontrol sistemlerinde güvenlik ve risk, tasarım sırasında dikkate alınmalıdır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 2,
+    "notePages": "38–39"
+  },
+  {
+    "question": "What is the function of the fundamental canons in the NSPE code of ethics?",
+    "options": [
+      "They contain practical information about the application of the codes.",
+      "They serve as an introduction referring to the moral values.",
+      "They define ground principles of the profession.",
+      "All of above."
+    ],
+    "answer": 2,
+    "hint": "Fundamental Canons mesleğin temel ilkelerini ve yükümlülüklerini tanımlar.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 3,
+    "notePages": "25–26"
+  },
+  {
+    "question": "Ethical decisions can be made using...",
+    "options": [
+      "Ethical codes",
+      "Laws",
+      "Workplace standards",
+      "All of them."
+    ],
+    "answer": 3,
+    "hint": "Etik kararlar kodlar, kanunlar ve standartlar yardımıyla alınabilir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 4,
+    "notePages": "27"
+  },
+  {
+    "question": "Which one below creates an ethical dilemma along with safety improvements?",
+    "options": [
+      "Macro issues",
+      "Cost of those improvements",
+      "Public health",
+      "Dignity of the profession"
+    ],
+    "answer": 1,
+    "hint": "Güvenlik iyileştirmeleri ürün maliyetini artırabilir; iki değer arasında çatışma oluşur.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 5,
+    "notePages": "42"
+  },
+  {
+    "question": "What is the content of the Professional obligations of NSPE code of ethics?",
+    "options": [
+      "Guidelines describing the standards of the profession",
+      "Fundamental principles and obligations",
+      "Items containing the existing laws related to engineering",
+      "Practical information for application of canons"
+    ],
+    "answer": 0,
+    "hint": "Professional Obligations mesleki davranış standartlarını açıklayan kılavuzdur.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 6,
+    "notePages": "25"
+  },
+  {
+    "question": "Which one is not among the basic preparation steps of a CBA report?",
+    "options": [
+      "Reporting safety issues within the project",
+      "Comparing with possible alternatives",
+      "Weighing each advantage and disadvantage of the project with an appropriate value.",
+      "Listing pros and cons of the project"
+    ],
+    "answer": 0,
+    "hint": "Temel adımlar: artı ve eksileri listele, değerlerini belirle, alternatiflerle karşılaştır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 7,
+    "notePages": "45"
+  },
+  {
+    "question": "Which one below states the main message of 3-Mile Island nuclear power plant disaster?",
+    "options": [
+      "Corporates should take responsibility.",
+      "Sometimes law lags behind.",
+      "Weighing each advantage and disadvantage of the project with an appropriate value.",
+      "Reporting safety issues within the project"
+    ],
+    "answer": 3,
+    "hint": "En yakın seçenek D. Notlarda asıl vurgu güvenli tasarım, güvenli işletim ve safe exit üzerinedir; mühendis güvenli çıkış yoksa uyarıda bulunmalıdır. Resmî anahtar yoktur.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 8,
+    "notePages": "43–44",
+    "provisionalAnswer": true
+  },
+  {
+    "question": "What was the main defect of the first CBA report about the Grand Ouest airport?",
+    "options": [
+      "Lack of alternatives",
+      "Lack of a safe exit",
+      "Lack of moral values",
+      "Lack of risk assessment"
+    ],
+    "answer": 0,
+    "hint": "İlk raporda yalnızca yeni havaalanı incelendi; mevcut havaalanının iyileştirilmesi değerlendirilmedi.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 9,
+    "notePages": "46–47"
+  },
+  {
+    "question": "In what kind of projects CBA reports are used?",
+    "options": [
+      "Nanotechnology",
+      "Airports",
+      "Large-scale projects like railway construction",
+      "All of them"
+    ],
+    "answer": 3,
+    "hint": "CBA yeni teknolojilerde, ulaşım ve büyük altyapı projelerinde kullanılabilir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 10,
+    "notePages": "47, 50"
+  },
+  {
+    "question": "Which one is not among the criteria for safe design?",
+    "options": [
+      "Rigorous testing of the prototype",
+      "Thinking about possible alternatives of the prototype",
+      "Computing warranty expenses",
+      "None of above"
+    ],
+    "answer": 2,
+    "hint": "Garanti masrafları güvensiz ürünün ikincil maliyetidir; güvenli tasarım kriteri değildir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 11,
+    "notePages": "42–43"
+  },
+  {
+    "question": "During the lectures, we have used several examples from BER (Board of Ethical Review). For us, what is the most important service of BER?",
+    "options": [
+      "They distinguish between micro and macro issues.",
+      "They apply the NSPE codes to cases those are fictionalized but based on actual events.",
+      "They explain workplace standards in an explicit manner.",
+      "They clarify the distinction between the law and the codes."
+    ],
+    "answer": 1,
+    "hint": "BER gerçek olaylara dayanan kurgulanmış vakalara NSPE kodlarını uygular.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 12,
+    "notePages": "26"
+  },
+  {
+    "question": "In the definition of safety we say that “A thing is safe if, were its risks fully known, those risks would be judged acceptable by reasonable persons in light of their settled value principles.” What is meant by those settled values?",
+    "options": [
+      "Environmental issues",
+      "Moral values",
+      "Welfare and safety of the public",
+      "Data, statistics"
+    ],
+    "answer": 1,
+    "hint": "Settled values, kişilerin yerleşik ahlaki değerleridir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 13,
+    "notePages": "39"
+  },
+  {
+    "question": "Considering the design of SUV cars, which one cannot be regarded as a macro issue?",
+    "options": [
+      "Being unstable to rollovers",
+      "Excessive air pollution",
+      "Design of the tires",
+      "Gas-guzzling"
+    ],
+    "answer": 2,
+    "hint": "Lastik tasarımı ürüne ilişkin micro issue; diğerleri notlarda macro issue olarak geçer.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 14,
+    "notePages": "13"
+  },
+  {
+    "question": "What is the main argument of utilitarianism as long as its relation to CBAs is considered?",
+    "options": [
+      "All moral values may compete and create an ethical dilemma.",
+      "Different societies may have different moral values.",
+      "Different moral values can be translated into a single, higher order value.",
+      "Some moral values like safety cannot be monetarized."
+    ],
+    "answer": 2,
+    "hint": "Farklı ahlaki değerler tek bir üst değere (utility, happiness, well-being) dönüştürülebilir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 15,
+    "notePages": "48"
+  },
+  {
+    "question": "When is the CBA of a project usually performed?",
+    "options": [
+      "In the middle stages to decide how to finalize the project",
+      "In the beginning to compare different alternatives etc.",
+      "At the very end to evaluate the total benefit and cost to public",
+      "None of above"
+    ],
+    "answer": 1,
+    "hint": "CBA çoğunlukla başlangıçta yapılır; süreç içinde de uygulanabilir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2025",
+    "questionNumber": 16,
+    "notePages": "50"
+  },
+  // 08.01.2025
+  {
+    "question": "What is the ethical dilemma of LeMessurier in the Citicorp case?",
+    "options": [
+      "Welfare of the public vs. environment",
+      "Responsibility to company vs. safety of the people",
+      "Avoiding deceptive acts vs. issuing public statements in an objective manner",
+      "Safety vs. efficiency"
+    ],
+    "answer": 1,
+    "hint": "Şirkete ve finansal paydaşlara karşı sorumluluk ile insanların güvenliği çatışır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 1,
+    "notePages": "15–16"
+  },
+  {
+    "question": "Which one of the following is a moral value?",
+    "options": [
+      "Efficiency",
+      "Respect for the environment",
+      "Responsibility to employer",
+      "All of them"
+    ],
+    "answer": 3,
+    "hint": "Üçü de ders notlarında ahlaki değer veya sorumluluk kapsamında yer alır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 2,
+    "notePages": "12, 18–21"
+  },
+  {
+    "question": "Which one is a use of code of ethics?",
+    "options": [
+      "They serve as reference for ethical decision making.",
+      "They serve as a supporting document for engineers in their action to ethical problems.",
+      "They are commitments to the ethical standards.",
+      "All of them."
+    ],
+    "answer": 3,
+    "hint": "Üçü de etik kodların kullanım amaçları olarak listelenmiştir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 3,
+    "notePages": "24"
+  },
+  {
+    "question": "Which one below is not among the (competing) moral values in Gilbane Gold case?",
+    "options": [
+      "To be honest in issuing public statements.",
+      "Efficiency of the factory.",
+      "Protection of engineer’s own career.",
+      "All of them."
+    ],
+    "answer": 1,
+    "hint": "Vakadaki listede sadakat, dürüstlük, toplum sağlığı ve kariyer vardır; fabrika verimliliği yoktur.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 4,
+    "notePages": "23"
+  },
+  {
+    "question": "What is the message given by the incidents about L-1011 planes?",
+    "options": [
+      "Engineers should prioritize safety in their design.",
+      "Corporates should be responsible for their action.",
+      "Ethical dilemmas are important in some engineering designs.",
+      "Each engineering society declared their own ethical codes."
+    ],
+    "answer": 0,
+    "hint": "Mühendisler tasarımda güvenliği önceliklendirmelidir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 5,
+    "notePages": "38–39"
+  },
+  {
+    "question": "During the lectures, we have used several examples from BER (Board of Ethical Review). For us, what is the most important service of BER?",
+    "options": [
+      "They distinguish between micro and macro issues.",
+      "They clarify the distinction between the law and the codes.",
+      "They explain workplace standards in an explicit manner.",
+      "They apply the NSPE codes to cases those are fictionalized but based on actual events."
+    ],
+    "answer": 3,
+    "hint": "BER, gerçek olaylardan uyarlanmış vakalara NSPE kodlarını uygular.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 6,
+    "notePages": "26"
+  },
+  {
+    "question": "In the definition of safety we say that “A thing is safe if, were its risks fully known, those risks would be judged acceptable by reasonable persons in light of their settled value principles.” What is meant by those settled values?",
+    "options": [
+      "Moral values",
+      "Data, statistics",
+      "Welfare and safety of the public",
+      "Environmental issues"
+    ],
+    "answer": 0,
+    "hint": "Settled values = moral values.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 7,
+    "notePages": "39"
+  },
+  {
+    "question": "What is the content of the Professional obligations of NSPE code of ethics?",
+    "options": [
+      "Guidelines describing the standards of the profession",
+      "Fundamental principles and obligations",
+      "Items containing the existing laws related to engineering",
+      "Practical information for application of canons"
+    ],
+    "answer": 0,
+    "hint": "Mesleki davranış standartlarını açıklayan kılavuzdur.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 8,
+    "notePages": "25"
+  },
+  {
+    "question": "What is the content of Rules of Practice of NSPE code of ethics?",
+    "options": [
+      "Fundamental and principal obligations",
+      "Practical information for application of canons",
+      "Items containing the existing laws related to engineering",
+      "Guidelines describing the standards of the profession"
+    ],
+    "answer": 1,
+    "hint": "Temel ilkelerin uygulamasına ilişkin pratik bilgiler içerir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 9,
+    "notePages": "25, 30"
+  },
+  {
+    "question": "Regarding safe design, which one is among the main causes of dilemmas?",
+    "options": [
+      "Cost of safety improvements of a product",
+      "Risk assessment in engineering",
+      "Micro and macro issues during the design",
+      "None of above"
+    ],
+    "answer": 0,
+    "hint": "Güvenlik iyileştirmesinin maliyeti etik ikilemin kaynağıdır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 10,
+    "notePages": "42"
+  },
+  {
+    "question": "What is the problem in the definition of safety and risk?",
+    "options": [
+      "The relativity of the concepts",
+      "The absence of risk-free activities in engineering",
+      "The impossibility of agreeing on a degree of safety for everybody",
+      "All of above"
+    ],
+    "answer": 3,
+    "hint": "Görecelilik, mutlak güvenliğin ve herkesçe kabul edilen güvenlik düzeyinin yokluğu.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 11,
+    "notePages": "39"
+  },
+  {
+    "question": "Which one is not among the criteria for safe design?",
+    "options": [
+      "Rigorous testing of the prototype",
+      "Computing warranty expenses",
+      "Thinking about possible alternatives of the prototype",
+      "None of above"
+    ],
+    "answer": 1,
+    "hint": "Garanti masrafı hesaplamak güvenli tasarım kriteri değildir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 12,
+    "notePages": "42–43"
+  },
+  {
+    "question": "What is the purpose of making a CBA?",
+    "options": [
+      "To determine whether a certain project is worth carrying",
+      "To justify a policy decision about a project",
+      "To evaluate the increase/decrease in societal well-being as a consequence of a project",
+      "All of above"
+    ],
+    "answer": 3,
+    "hint": "Üçü de CBA/SCBA amaçlarıyla uyumludur.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 13,
+    "notePages": "47–48"
+  },
+  {
+    "question": "What is CBA?",
+    "options": [
+      "It is an analysis to determine micro issues regarding the project.",
+      "It is an analysis to evaluate cost and benefits to determine the net value of the project.",
+      "It is a method of solving ethical problems in engineering designs.",
+      "All of above"
+    ],
+    "answer": 1,
+    "hint": "CBA maliyet ve faydaların karşılaştırıldığı ekonomik analizdir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 14,
+    "notePages": "47"
+  },
+  {
+    "question": "Which one is not an objection made against CBAs?",
+    "options": [
+      "They may not include some of the future consequences of a project.",
+      "They are not simple and not applicable to many cases.",
+      "They assign monetary values even to non-market goods.",
+      "They may not include all possible factors which affects the analysis."
+    ],
+    "answer": 1,
+    "hint": "Notlarda basitlik, yöntemin yaygın kullanım nedeni olarak açıklanır; diğerleri eleştiridir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 15,
+    "notePages": "48–51"
+  },
+  {
+    "question": "What is the main argument of utilitarianism as long as its relation to CBAs is considered?",
+    "options": [
+      "All moral values may compete and create an ethical dilemma.",
+      "Different societies may have different moral values.",
+      "Different moral values can be translated into a single, higher order value.",
+      "Some moral values like safety cannot be monetarized."
+    ],
+    "answer": 2,
+    "hint": "Farklı ahlaki değerlerin tek bir üst değere dönüştürülebilmesi.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "08.01.2025",
+    "questionNumber": 16,
+    "notePages": "48"
+  },
+  // 12.06.2024
+  {
+    "question": "What is the content of the Professional obligations of NSPE code of ethics?",
+    "options": [
+      "Fundamental principles and obligations",
+      "Guidelines describing the standards of the profession",
+      "Items containing the existing laws related to engineering",
+      "Practical information for application of canons"
+    ],
+    "answer": 1,
+    "hint": "Mesleki davranış standartlarını açıklayan kılavuzdur.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 1,
+    "notePages": "25"
+  },
+  {
+    "question": "What is the function of the Preamble in the NSPE code of ethics?",
+    "options": [
+      "It defines ground principles of the profession.",
+      "It contains practical information about the application of the codes.",
+      "It serves as an introduction referring to moral values.",
+      "None of above"
+    ],
+    "answer": 2,
+    "hint": "Preamble ahlaki değerlere atıfta bulunan giriş bölümüdür.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 2,
+    "notePages": "25"
+  },
+  {
+    "question": "What is the problem in the definition of safety and risk?",
+    "options": [
+      "The relativity of the concepts",
+      "The absence of risk-free activities in engineering",
+      "The impossibility of agreeing on a degree of safety for everybody",
+      "All of above"
+    ],
+    "answer": 3,
+    "hint": "Üçü de güvenlik ve risk tanımının sorunlarıdır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 3,
+    "notePages": "39"
+  },
+  {
+    "question": "Which one is a source of a problem of objectivity in the definition of risk and safety?",
+    "options": [
+      "Overestimation of risks",
+      "Ethical dilemmas regarding safety",
+      "Moral issues in risk assessment",
+      "None of above"
+    ],
+    "answer": 0,
+    "hint": "Risklerin olduğundan yüksek veya düşük tahmini objektifliği bozar.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 4,
+    "notePages": "39"
+  },
+  {
+    "question": "In the definition of safety we say that “A thing is safe if, were its risks fully known, those risks would be judged acceptable by reasonable persons in light of their settled value principles.” What is meant by those settled values?",
+    "options": [
+      "Data, statistics",
+      "Moral values",
+      "Welfare and safety of the public",
+      "Environmental issues"
+    ],
+    "answer": 1,
+    "hint": "Yerleşik değerler ahlaki değerleri ifade eder.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 5,
+    "notePages": "39"
+  },
+  {
+    "question": "Which of the following is a factor that affects the perception of the risk?",
+    "options": [
+      "Information and knowledge",
+      "Macro issues like environmental degradation",
+      "Delayed job completion",
+      "All of above"
+    ],
+    "answer": 0,
+    "hint": "Bilgi risk algısını etkiler; diğerleri zarar türü veya nedeni olarak geçer.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 6,
+    "notePages": "39–40"
+  },
+  {
+    "question": "Regarding safe design, which one is among the main causes of dilemmas?",
+    "options": [
+      "Risk assessment in engineering",
+      "Cost of safety improvements of a product",
+      "Micro and macro issues during the design",
+      "None of above"
+    ],
+    "answer": 1,
+    "hint": "Güvenlik iyileştirmeleri ile bunların maliyetleri çatışabilir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 7,
+    "notePages": "42"
+  },
+  {
+    "question": "Which one is not among the criteria for safe design?",
+    "options": [
+      "Rigorous testing of the prototype",
+      "Thinking about possible alternatives of the prototype",
+      "Computing warranty expenses",
+      "None of above"
+    ],
+    "answer": 2,
+    "hint": "Garanti giderleri güvenli tasarım kriteri değildir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 8,
+    "notePages": "42–43"
+  },
+  {
+    "question": "What is CBA?",
+    "options": [
+      "It is an analysis to determine micro issues regarding the project.",
+      "It is a method of solving ethical problems in engineering designs.",
+      "It is an analysis to evaluate cost and benefits to determine the net value of the project.",
+      "All of above"
+    ],
+    "answer": 2,
+    "hint": "CBA projenin maliyet ve faydalarını değerlendiren ekonomik analizdir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 9,
+    "notePages": "47"
+  },
+  {
+    "question": "In which type of projects are CBAs used?",
+    "options": [
+      "Large scale projects with infrastructural planning",
+      "Projects including new technologies, like nanotechnology",
+      "Projects of nuclear power plants",
+      "All of above"
+    ],
+    "answer": 3,
+    "hint": "CBA altyapı, yeni teknoloji ve enerji projelerinde kullanılır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 10,
+    "notePages": "47"
+  },
+  {
+    "question": "What is the purpose of making a SCBA?",
+    "options": [
+      "To determine whether a certain project is worth carrying",
+      "To justify a policy decision about a project",
+      "To evaluate the increase/decrease in societal well-being as a consequence of a project",
+      "All of above"
+    ],
+    "answer": 3,
+    "hint": "Üç seçenek de sosyal maliyet-fayda analizinin amaçlarıyla uyumludur.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 11,
+    "notePages": "47–48"
+  },
+  {
+    "question": "What is the main argument of utilitarianism as long as its relation to CBAs is considered?",
+    "options": [
+      "All moral values may compete and create an ethical dilemma.",
+      "Different societies may have different moral values.",
+      "Some moral values like safety cannot be monetarized.",
+      "Different moral values can be translated into a single, higher order value."
+    ],
+    "answer": 3,
+    "hint": "Farklı değerlerin tek bir üst değere dönüştürülebilmesi.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 12,
+    "notePages": "48"
+  },
+  {
+    "question": "Which one is not an objection made against CBAs?",
+    "options": [
+      "They are not simple and not applicable to many cases.",
+      "They may not include some of the future consequences of a project.",
+      "They assign monetary values even to non-market goods.",
+      "They may not include all possible factors which affects the analysis."
+    ],
+    "answer": 0,
+    "hint": "Ders notlarında basitlik yöntemin yaygınlığını açıklar. Diğer şıklar eleştirilerdir.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 13,
+    "notePages": "48–51"
+  },
+  {
+    "question": "When is the CBA of a project usually performed?",
+    "options": [
+      "At the very end to evaluate the total benefit and cost to public.",
+      "In the middle stages to decide how to finalize the project.",
+      "In the beginning to compare different alternatives etc.",
+      "None of above."
+    ],
+    "answer": 2,
+    "hint": "CBA çoğunlukla proje başlangıcında yapılır.",
+    "origin": "past_exam",
+    "exam": "final",
+    "examSession": "12.06.2024",
+    "questionNumber": 14,
+    "notePages": "50"
   }
-]
-;
+];

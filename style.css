@@ -155,6 +155,14 @@ body {
     gap: 12px;
 }
 
+.final-selection-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.final-selection-grid .btn-full {
+    grid-column: 1 / -1;
+}
+
 .btn-category {
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid var(--glass-border);
@@ -222,6 +230,28 @@ body {
     min-height: 400px;
     display: flex;
     flex-direction: column;
+}
+
+.question-source {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+#question-source {
+    margin-bottom: 8px;
+}
+
+.answer-feedback {
+    margin-top: 20px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    line-height: 1.5;
+}
+
+.answer-feedback .question-source {
+    margin-top: 4px;
 }
 
 #question-text {
@@ -312,6 +342,7 @@ body {
     .title { font-size: 2.2rem; }
     #question-text { font-size: 1.25rem; }
     .option-btn { padding: 14px 18px; font-size: 1rem; }
+    .final-selection-grid { grid-template-columns: 1fr; }
 }
 
 /* Course Tabs Switcher */
@@ -359,12 +390,6 @@ body {
 
 .course-grid.active {
     display: block;
-}
-
-.course-status {
-    color: var(--text-muted);
-    font-size: 0.9rem;
-    margin-top: 16px;
 }
 
 .grid-section-title {

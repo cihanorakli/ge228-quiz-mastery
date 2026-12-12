@@ -21,14 +21,14 @@ const progressText = document.getElementById('progress-text');
 const wrongCounterEl = document.getElementById('wrong-counter');
 const correctCounterEl = document.getElementById('correct-counter');
 const optionsContainer = document.getElementById('options-container');
+const questionSource = document.getElementById('question-source');
 const questionText = document.getElementById('question-text');
+const answerFeedback = document.getElementById('answer-feedback');
+const answerExplanation = document.getElementById('answer-explanation');
+const answerNotePages = document.getElementById('answer-note-pages');
 const nextBtn = document.getElementById('next-btn');
 const welcomeSubtitle = document.getElementById('welcome-subtitle');
 const welcomeQCount = document.getElementById('welcome-q-count');
-const engr400StartBtn = document.getElementById('engr400-start-btn');
-const engr400PastExamBtn = document.getElementById('engr400-past-exam-btn');
-const engr400AiBtn = document.getElementById('engr400-ai-btn');
-const engr400Status = document.getElementById('engr400-status');
 
 // Batch Elements
 const batchTitle = document.getElementById('batch-title');
@@ -37,13 +37,12 @@ const nextBatchBtn = document.getElementById('next-batch-btn');
 
 // Initial Load
 document.querySelectorAll('.btn-category, .btn-primary[data-mode]').forEach(btn => {
-    btn.addEventListener('click', () => {
-        const mode = btn.getAttribute('data-mode');
-        const chapter = btn.getAttribute('data-chapter');
-        const exam = btn.getAttribute('data-exam');
-        const sourceType = btn.getAttribute('data-source-type');
-        startQuiz(mode, chapter, exam, sourceType);
-    });
+    btn.addEventListener('click', () => startQuiz(btn.dataset));
+});
+document.querySelectorAll('#engr400-grid [data-mode]').forEach(btn => {
+    const count = getQuizQuestions('engr400', btn.dataset).length;
+    btn.querySelector('.question-count').textContent = `(${count} Soru)`;
+    btn.disabled = count === 0;
 });
 document.getElementById('restart-btn').addEventListener('click', () => location.reload());
 document.getElementById('next-batch-btn').addEventListener('click', startNextBatch);
@@ -72,46 +71,32 @@ document.querySelectorAll('.course-tab').forEach(tab => {
             const questionCount = engr400QuestionsData.length;
             welcomeSubtitle.innerText = "ENGR 400'den 100 almayan kalmasın.";
             welcomeQCount.innerHTML = `<i class="icon-q"></i> ${questionCount} Soru`;
-            engr400StartBtn.disabled = questionCount === 0;
-            engr400PastExamBtn.disabled = questionCount === 0;
-            engr400AiBtn.disabled = questionCount === 0;
-            engr400Status.innerText = questionCount === 0 ? 'Sorular yakında eklenecek.' : '';
         }
     });
 });
 
-function startQuiz(mode, chapterName = null, examType = null, sourceType = null) {
-    let filtered = [];
-    let batchSize = 20;
+function getQuizQuestions(course, { chapter, exam, sourceType, examSession }) {
+    const courseQuestions = course === 'engr400' ? engr400QuestionsData : questionsData.filter(q =>
+        (q.course || 'ge228').toLowerCase() === course
+    );
+    const defaultExam = course === 'engr400' ? 'midterm' : 'final';
 
-    // Filter questions by active course
-    const courseQuestions = activeCourse === 'engr400' ? engr400QuestionsData : questionsData.filter(q => {
-        const qCourse = q.course ? q.course.toLowerCase() : 'ge228';
-        return qCourse === activeCourse;
-    });
+    return courseQuestions.filter(q =>
+        (!exam || (q.exam || defaultExam).toLowerCase() === exam) &&
+        (!chapter || q.chapter === chapter) &&
+        (!sourceType || q.origin === sourceType) &&
+        (!examSession || q.examSession === examSession)
+    );
+}
 
-    // Filter by exam type (midterm/final) if course is GE 228
-    let examQuestions = [...courseQuestions];
-    if (activeCourse === 'ge228' && examType) {
-        examQuestions = courseQuestions.filter(q => {
-            const qExam = q.exam ? q.exam.toLowerCase() : 'final';
-            return qExam === examType.toLowerCase();
-        });
+function startQuiz(settings) {
+    const filtered = getQuizQuestions(activeCourse, settings);
+    if (filtered.length === 0) return;
+
+    const batchSize = settings.mode === 'mixed' ? Math.min(40, filtered.length) : filtered.length;
+    if (settings.mode !== 'session') {
+        shuffleArray(filtered);
     }
-
-    if (mode === 'chapter') {
-        filtered = examQuestions.filter(q => q.chapter === chapterName);
-        batchSize = filtered.length;
-    } else if (mode === 'source') {
-        filtered = examQuestions.filter(q => q.origin === sourceType);
-        batchSize = filtered.length;
-    } else {
-        // Mixed mode
-        filtered = [...examQuestions];
-        batchSize = Math.min(40, filtered.length);
-    }
-
-    shuffleArray(filtered);
 
     // Divide into batches
     allBatches = [];
@@ -133,9 +118,6 @@ function startBatch(index) {
     // Reset batch stats
     batchCorrectCount = 0;
 
-    // Shuffle the batch queue
-    shuffleArray(queue);
-
     updateUI();
     showScreen('quiz-screen');
     loadQuestion();
@@ -153,6 +135,7 @@ function loadQuestion() {
     }
 
     nextBtn.style.display = 'none';
+    answerFeedback.hidden = true;
     const currentQ = queue[0];
 
     // Track if this is a repeat question
@@ -160,13 +143,17 @@ function loadQuestion() {
         currentQ.missedInBatch = false;
     }
 
+    questionSource.hidden = !currentQ.examSession;
+    if (currentQ.examSession) {
+        questionSource.textContent = `${currentQ.examSession} · Soru ${currentQ.questionNumber}`;
+    }
     questionText.innerText = currentQ.question;
     optionsContainer.innerHTML = '';
 
     currentQ.options.forEach((option, index) => {
         const btn = document.createElement('button');
         btn.className = 'option-btn';
-        btn.innerText = option;
+        btn.innerText = currentQ.examSession ? `${String.fromCharCode(65 + index)}) ${option}` : option;
         btn.addEventListener('click', () => handleAnswer(index, btn));
         optionsContainer.appendChild(btn);
     });
@@ -197,6 +184,11 @@ function handleAnswer(selectedIndex, clickedBtn) {
         lastAnswerCorrect = false;
     }
 
+    if (currentQ.examSession) {
+        answerExplanation.textContent = currentQ.provisionalAnswer ? `Muhtemel cevap. ${currentQ.hint}` : currentQ.hint;
+        answerNotePages.textContent = `Ders notu s. ${currentQ.notePages}`;
+        answerFeedback.hidden = false;
+    }
     nextBtn.style.display = 'block';
 }
 
