@@ -159,8 +159,8 @@ body {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.final-selection-grid .btn-full {
-    grid-column: 1 / -1;
+.final-mode-grid {
+    margin-top: 12px;
 }
 
 .btn-category {

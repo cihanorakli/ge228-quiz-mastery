@@ -143,9 +143,11 @@ function loadQuestion() {
         currentQ.missedInBatch = false;
     }
 
-    questionSource.hidden = !currentQ.examSession;
-    if (currentQ.examSession) {
-        questionSource.textContent = `${currentQ.examSession} · Soru ${currentQ.questionNumber}`;
+    const { examSession, questionNumber } = currentQ;
+    questionSource.hidden = !questionNumber;
+    if (questionNumber) {
+        const source = examSession || 'AI Final Tahmini';
+        questionSource.textContent = `${source} · Soru ${questionNumber}`;
     }
     questionText.innerText = currentQ.question;
     optionsContainer.innerHTML = '';
@@ -153,7 +155,7 @@ function loadQuestion() {
     currentQ.options.forEach((option, index) => {
         const btn = document.createElement('button');
         btn.className = 'option-btn';
-        btn.innerText = currentQ.examSession ? `${String.fromCharCode(65 + index)}) ${option}` : option;
+        btn.innerText = questionNumber ? `${String.fromCharCode(65 + index)}) ${option}` : option;
         btn.addEventListener('click', () => handleAnswer(index, btn));
         optionsContainer.appendChild(btn);
     });
@@ -184,7 +186,7 @@ function handleAnswer(selectedIndex, clickedBtn) {
         lastAnswerCorrect = false;
     }
 
-    if (currentQ.examSession) {
+    if (currentQ.notePages) {
         answerExplanation.textContent = currentQ.provisionalAnswer ? `Muhtemel cevap. ${currentQ.hint}` : currentQ.hint;
         answerNotePages.textContent = `Ders notu s. ${currentQ.notePages}`;
         answerFeedback.hidden = false;

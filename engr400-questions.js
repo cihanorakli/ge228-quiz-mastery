@@ -1545,5 +1545,606 @@ const engr400QuestionsData =
     "examSession": "12.06.2024",
     "questionNumber": 14,
     "notePages": "50"
+  },
+  // Final tahmin soruları: ENGR400_40_Final_Tahmin_Sorusu_Cevapli.pdf
+  {
+    "question": "Which one of the following best describes the concept of safe exit in engineering?",
+    "options": [
+      "A product should be completely free of risks.",
+      "A product should fail safely and be capable of being abandoned safely.",
+      "A product should satisfy the financial expectations of the company.",
+      "A product should comply only with existing laws."
+    ],
+    "answer": 1,
+    "hint": "Sistem arızalandığında güvenli biçimde arızalanmalı ve gerektiğinde güvenli şekilde terk edilebilmelidir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 1,
+    "notePages": "44"
+  },
+  {
+    "question": "What is the ethical dilemma in BER Case 93-7?",
+    "options": [
+      "Efficiency vs. environmental protection",
+      "Professional competence vs. financial benefits",
+      "Confidentiality vs. safety, health and welfare of the public",
+      "Public safety vs. environmental protection"
+    ],
+    "answer": 2,
+    "hint": "Gizlilik yükümlülüğü ile toplumun güvenliğini koruma yükümlülüğü çatışır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 2,
+    "notePages": "27"
+  },
+  {
+    "question": "Which one is among the fundamental criticisms of utilitarianism in relation to CBAs?",
+    "options": [
+      "Difficulty of predicting the future consequences of present decisions",
+      "Inability to compare different projects",
+      "Exclusion of all monetary values",
+      "Inability to evaluate large-scale engineering projects"
+    ],
+    "answer": 0,
+    "hint": "Bugünkü kararların gelecekteki sonuçlarını doğru öngörmek zordur.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 3,
+    "notePages": "49"
+  },
+  {
+    "question": "Which one of the following cannot be regarded as a macro issue?",
+    "options": [
+      "Environmental degradation caused by industrial activities",
+      "Social consequences of technological development",
+      "Laws regulating engineering activities",
+      "Selection of materials during the design of a product"
+    ],
+    "answer": 3,
+    "hint": "Malzeme seçimi ürün tasarımına ilişkin bir micro issue örneğidir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 4,
+    "notePages": "13"
+  },
+  {
+    "question": "What is the minimum requirement for a safe design?",
+    "options": [
+      "Elimination of all possible risks",
+      "Compliance with existing and applicable laws",
+      "Minimization of production costs",
+      "Agreement of all individuals on the safety of the product"
+    ],
+    "answer": 1,
+    "hint": "Güvenli tasarımın asgari koşulu geçerli yasalara uymaktır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 5,
+    "notePages": "42"
+  },
+  {
+    "question": "Which one is NOT among the factors affecting the perception of risk?",
+    "options": [
+      "Whether the risk is accepted voluntarily",
+      "The effects of information and knowledge",
+      "The calculation of warranty expenses",
+      "Whether the potential victims are identifiable beforehand"
+    ],
+    "answer": 2,
+    "hint": "Garanti giderleri maliyet kalemidir; risk algısı faktörü olarak listelenmez.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 6,
+    "notePages": "40, 42"
+  },
+  {
+    "question": "What determines which consequences should be included in a CBA?",
+    "options": [
+      "The scope of the analysis",
+      "The fundamental canons of NSPE",
+      "The professional competence of the engineer alone",
+      "The total construction cost alone"
+    ],
+    "answer": 0,
+    "hint": "Analize hangi sonuçların dahil edileceğini analizin kapsamı belirler.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 7,
+    "notePages": "50"
+  },
+  {
+    "question": "What is the main ethical issue emphasized in the Intel Pentium case?",
+    "options": [
+      "The absence of a safe exit",
+      "The lack of alternatives in a CBA",
+      "Voluntary acceptance of risks",
+      "Corporate responsibility and honesty regarding product defects"
+    ],
+    "answer": 3,
+    "hint": "Ürün kusurunun dürüstçe açıklanması ve şirketin sorumluluk üstlenmesi önemlidir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 8,
+    "notePages": "36"
+  },
+  {
+    "question": "According to the NSPE code of ethics, which obligation has the highest priority?",
+    "options": [
+      "Acting as a faithful agent of the employer",
+      "Protecting the safety, health and welfare of the public",
+      "Protecting the reputation of the company",
+      "Maintaining the confidentiality of the client"
+    ],
+    "answer": 1,
+    "hint": "Birinci temel ilke, toplumun güvenliği, sağlığı ve refahına öncelik verir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 9,
+    "notePages": "26"
+  },
+  {
+    "question": "Which step in resolving ethical dilemmas refers to identifying all the relevant moral values?",
+    "options": [
+      "Conceptual clarity",
+      "Being informed about the facts",
+      "Moral clarity",
+      "Being informed about the options"
+    ],
+    "answer": 2,
+    "hint": "Moral clarity, ilgili tüm ahlaki değerleri belirleme adımıdır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 10,
+    "notePages": "20"
+  },
+  {
+    "question": "In BER Case 96-4, what should the engineer recommend regarding the software?",
+    "options": [
+      "Further testing and full disclosure of the risks to management",
+      "Immediate implementation because the software meets existing standards",
+      "Avoiding additional tests because they are costly",
+      "Waiting until the new standards become legally binding before reporting the issue"
+    ],
+    "answer": 0,
+    "hint": "Mühendis riskleri yönetime eksiksiz bildirmeli ve ek test önermelidir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 11,
+    "notePages": "35–36"
+  },
+  {
+    "question": "When did Ford prepare the CBA used to defend its decision in the Ford Pinto case?",
+    "options": [
+      "Before beginning the design of the car",
+      "During the initial prototype testing",
+      "Before deciding the location of the fuel tank",
+      "After the company had been sued"
+    ],
+    "answer": 3,
+    "hint": "Ders notuna göre Ford, savunmasında kullandığı CBA’yı dava edildikten sonra hazırlamıştır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 12,
+    "notePages": "49"
+  },
+  {
+    "question": "Which one of the following best describes the concept of risk?",
+    "options": [
+      "The complete absence of safety",
+      "The potential that something unwanted and harmful may occur",
+      "The monetary cost of improving a product",
+      "The probability of financial loss only"
+    ],
+    "answer": 1,
+    "hint": "Risk, istenmeyen ve zararlı bir olayın meydana gelme potansiyelidir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 13,
+    "notePages": "39"
+  },
+  {
+    "question": "What was the main conclusion of the second SCBA regarding the Grand Ouest Airport project?",
+    "options": [
+      "The new airport should be built without further investigation.",
+      "Environmental consequences should be excluded from the analysis.",
+      "Optimization of the existing airport was economically more sensible.",
+      "The original passenger growth estimates were necessarily correct."
+    ],
+    "answer": 2,
+    "hint": "Mevcut havaalanını iyileştirmek ekonomik açıdan daha mantıklı bulunmuştur.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 14,
+    "notePages": "46–47"
+  },
+  {
+    "question": "Which one of the following can be considered a non-market good in a SCBA?",
+    "options": [
+      "Construction materials",
+      "Labor expenses",
+      "Transportation equipment",
+      "Environmental quality"
+    ],
+    "answer": 3,
+    "hint": "Çevre kalitesinin doğrudan belirlenmiş bir piyasa fiyatı yoktur.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 15,
+    "notePages": "48, 51"
+  },
+  {
+    "question": "What is the main ethical message of the Challenger disaster?",
+    "options": [
+      "Engineers should not ignore their professional obligations regarding public safety under management pressure.",
+      "Engineers should always follow the decisions of their managers.",
+      "Financial interests should have priority when technical evidence is inconclusive.",
+      "Compliance with company policies eliminates professional responsibility."
+    ],
+    "answer": 0,
+    "hint": "Yönetim baskısı, mühendisin kamu güvenliğine yönelik mesleki yükümlülüklerini ortadan kaldırmaz.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 16,
+    "notePages": "28–29"
+  },
+  {
+    "question": "Which one of the following is NOT a characteristic of a profession?",
+    "options": [
+      "Absence of ethical standards and professional responsibilities",
+      "Extensive training based on professional knowledge",
+      "Knowledge and skills important to the well-being of society",
+      "A degree of autonomy in the workplace"
+    ],
+    "answer": 0,
+    "hint": "Meslek; uzmanlık, eğitim, özerklik ve etik standartlarla tanımlanır. Etik sorumluluğun olmaması bir meslek özelliği değildir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 17,
+    "notePages": "8–9"
+  },
+  {
+    "question": "What is the main goal of studying engineering ethics according to the lectures?",
+    "options": [
+      "To replace technical education with legal training",
+      "To increase moral autonomy",
+      "To eliminate the need for professional judgment",
+      "To maximize the financial benefits of every project"
+    ],
+    "answer": 1,
+    "hint": "Moral autonomy, etik meseleler hakkında akılcı ve bağımsız düşünme becerisi ve alışkanlığıdır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 18,
+    "notePages": "14"
+  },
+  {
+    "question": "Which one of the following is a reason for moral problems in engineering?",
+    "options": [
+      "Tunnel vision overlooking suitable alternatives",
+      "Incompetence among engineers",
+      "Silo mentality preventing information flow",
+      "All of above"
+    ],
+    "answer": 3,
+    "hint": "Tünel görüşü, bölümler arası iletişim engeli ve yetersiz uzmanlık, notta ahlaki problemlerin nedenleri arasında sayılır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 19,
+    "notePages": "13–14"
+  },
+  {
+    "question": "Which meaning of responsibility refers to being answerable for meeting particular obligations?",
+    "options": [
+      "Causal responsibility",
+      "Legal responsibility",
+      "Accountability",
+      "Job responsibility"
+    ],
+    "answer": 2,
+    "hint": "Accountability, kişinin yükümlülüklerini yerine getirmesi hakkında açıklama yapabilmesi ve hesap verebilmesidir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 20,
+    "notePages": "16–17"
+  },
+  {
+    "question": "What was the primary ethical conflict in the development of the removable pull tabs of aluminum cans?",
+    "options": [
+      "Corporate ownership vs. patent rights",
+      "Customer convenience and cost vs. protection of the environment and safety",
+      "Legal responsibility vs. causal responsibility",
+      "Professional competence vs. confidentiality"
+    ],
+    "answer": 1,
+    "hint": "Çıkarılabilir açma halkaları kullanışlıydı fakat çevre kirliliği ve yaralanma riski oluşturuyordu.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 21,
+    "notePages": "18–19"
+  },
+  {
+    "question": "Which one is the function of the Rules of Practice in the NSPE code of ethics?",
+    "options": [
+      "Providing practical information for the application of fundamental canons",
+      "Introducing moral values of the profession",
+      "Listing existing laws related to engineering",
+      "Defining the fundamental principles of the profession"
+    ],
+    "answer": 0,
+    "hint": "Rules of Practice, Fundamental Canons ilkelerinin pratik durumlarda nasıl uygulanacağını açıklar.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 22,
+    "notePages": "25, 30"
+  },
+  {
+    "question": "What should engineers do if their professional judgment is overruled under circumstances endangering life or property?",
+    "options": [
+      "Disclose all confidential information regardless of relevance",
+      "Approve the project if it meets the financial targets",
+      "Notify their employer or client and such other authority as may be appropriate",
+      "Follow the decision without reporting the danger"
+    ],
+    "answer": 2,
+    "hint": "Rules of Practice II.1.a, tehlike durumunda işveren veya müşterinin ve gerektiğinde ilgili yetkili makamın bilgilendirilmesini gerektirir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 23,
+    "notePages": "27, 30"
+  },
+  {
+    "question": "Which fundamental canon is most directly related to engineers issuing accurate and objective technical reports?",
+    "options": [
+      "Enhancing the reputation of the profession",
+      "Performing services only in areas of competence",
+      "Acting as faithful agents or trustees",
+      "Issuing public statements only in an objective and truthful manner"
+    ],
+    "answer": 3,
+    "hint": "Üçüncü temel ilke, kamusal açıklamaların nesnel ve doğru olmasını gerektirir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 24,
+    "notePages": "26, 31"
+  },
+  {
+    "question": "According to the Rules of Practice, when may engineers undertake assignments in a specific technical field?",
+    "options": [
+      "Whenever a client accepts the risk of their incompetence",
+      "When qualified by education or experience in the field",
+      "Whenever they have a professional title, regardless of their field",
+      "Whenever the employer asks them to do so"
+    ],
+    "answer": 1,
+    "hint": "Mühendis yalnızca eğitimi veya deneyimiyle yetkin olduğu teknik alanlarda iş üstlenmelidir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 25,
+    "notePages": "30"
+  },
+  {
+    "question": "What is the main function of the Professional Obligations section of the NSPE code of ethics?",
+    "options": [
+      "Providing guidelines describing standards of professional conduct",
+      "Introducing the moral values of the profession",
+      "Defining only the six fundamental canons",
+      "Replacing applicable engineering laws"
+    ],
+    "answer": 0,
+    "hint": "Professional Obligations, mesleki davranış standartlarını tanımlayan rehberdir; Preamble veya Fundamental Canons ile karıştırılmamalıdır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 26,
+    "notePages": "25, 32"
+  },
+  {
+    "question": "Which one of the following is a main lesson of the Ford Pinto case as discussed in Lecture 1?",
+    "options": [
+      "A company has no moral responsibility for its products.",
+      "A legal product is always an ethically acceptable product.",
+      "Compliance with the law does not necessarily mean that a decision is ethical.",
+      "Engineering ethics deals only with violations of existing laws."
+    ],
+    "answer": 2,
+    "hint": "Ford Pinto mevcut yasal koşulları karşılasa da bilinen güvenlik sorunu etik bir çatışma yaratmıştır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 27,
+    "notePages": "9–10"
+  },
+  {
+    "question": "Which one is NOT among the competing moral values explicitly listed in the Gilbane Gold case?",
+    "options": [
+      "Loyalty to the employer",
+      "Honesty in reporting data to public authorities",
+      "Protection of the engineer’s own career",
+      "Efficiency of the factory"
+    ],
+    "answer": 3,
+    "hint": "Notta şirkete sadakat, dürüst raporlama, toplum sağlığı ve kariyer korunması sayılır; fabrika verimliliği bu listede yoktur.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 28,
+    "notePages": "23"
+  },
+  {
+    "question": "Which of the following is a factor influencing the acceptability and perception of risk?",
+    "options": [
+      "Whether potential victims are identifiable beforehand",
+      "Whether the risk is voluntarily accepted",
+      "Whether the effects are immediately noticeable",
+      "All of above"
+    ],
+    "answer": 3,
+    "hint": "Üç seçenek de risk algısı ve kabul edilebilirliği etkileyen faktörler arasında yer alır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 29,
+    "notePages": "40"
+  },
+  {
+    "question": "Why may two reasonable persons have different judgments about the safety of the same product?",
+    "options": [
+      "Risks can only be evaluated by comparing production costs.",
+      "Their personal values and judgments of acceptable risk may differ.",
+      "Absolute safety is attainable in every engineering activity.",
+      "Safety always has a universally agreed numerical value."
+    ],
+    "answer": 1,
+    "hint": "Güvenlik göreli bir kavramdır. Kişisel değerler ve kabul edilebilir risk hakkındaki görüşler değişebilir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 30,
+    "notePages": "39"
+  },
+  {
+    "question": "Which one of the following is among the criteria for safe design?",
+    "options": [
+      "Anticipating possible misuses of the product and designing to avoid them",
+      "Testing the prototype only for production cost",
+      "Accepting the first design without exploring alternatives",
+      "Calculating warranty expenses as the sole criterion"
+    ],
+    "answer": 0,
+    "hint": "Olası yanlış kullanımları öngörmek ve bunlara karşı tasarım yapmak güvenli tasarım kriterlerinden biridir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 31,
+    "notePages": "42–43"
+  },
+  {
+    "question": "According to the lectures, which one is a possible secondary cost of an unsafe product to the manufacturer?",
+    "options": [
+      "Warranty expenses",
+      "Loss of customer goodwill",
+      "Loss of customers following injuries caused by the product",
+      "All of above"
+    ],
+    "answer": 3,
+    "hint": "Güvensiz ürünler garanti masrafı, itibar kaybı ve müşteri kaybı gibi ikincil maliyetlere yol açabilir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 32,
+    "notePages": "42"
+  },
+  {
+    "question": "Which one of the following best explains the incidents discussed in the Three Mile Island case?",
+    "options": [
+      "The absence of any technical or operational problem",
+      "Only a lack of financial alternatives",
+      "Human errors in operation and failures of complicated control systems",
+      "Only environmental damage caused by an earthquake"
+    ],
+    "answer": 2,
+    "hint": "Ders notu, insan kaynaklı işletme hatalarını ve karmaşık kontrol sistemlerinin arızalarını birlikte vurgular.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 33,
+    "notePages": "43"
+  },
+  {
+    "question": "Which one below is an example of a safe exit?",
+    "options": [
+      "Providing usable fire escapes in buildings",
+      "Increasing the speed of a train",
+      "Reducing the cost of construction materials",
+      "Increasing the number of passengers without providing evacuation capacity"
+    ],
+    "answer": 0,
+    "hint": "Kullanılabilir yangın çıkışları, bir sistemin güvenle terk edilebilmesini sağlayan safe exit örneğidir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 34,
+    "notePages": "44"
+  },
+  {
+    "question": "Which one is NOT among the basic steps in preparing a CBA as described in Lecture 7?",
+    "options": [
+      "Weighing the aspects using appropriate measures",
+      "Choosing a project before considering its costs and benefits",
+      "Comparing the project with alternatives",
+      "Listing the positive and negative aspects"
+    ],
+    "answer": 1,
+    "hint": "CBA önce olumlu ve olumsuz yönleri listeler, uygun ölçülerle değerlendirir ve alternatifleri karşılaştırır.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 35,
+    "notePages": "45"
+  },
+  {
+    "question": "Which important consequence was omitted from the original CBA of the Grand Ouest Airport project and considered in later reports?",
+    "options": [
+      "Expected travel-time savings",
+      "Noise reduction benefits",
+      "Negative environmental effects on the habitat",
+      "Construction costs"
+    ],
+    "answer": 2,
+    "hint": "İlk raporda habitat üzerindeki çevresel zararlar kapsam dışında bırakılmış, daha sonra bu etkiler de değerlendirilmiştir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 36,
+    "notePages": "46, 50"
+  },
+  {
+    "question": "Which one is the main argument of utilitarianism in relation to CBA?",
+    "options": [
+      "Different morally relevant values can be translated into a single higher-order value.",
+      "All morally relevant values must remain incomparable.",
+      "Moral decisions should ignore the consequences of a project.",
+      "Legal responsibility is the only basis of moral judgment."
+    ],
+    "answer": 0,
+    "hint": "Faydacılık, farklı değerleri fayda, mutluluk veya refah gibi tek bir üst değere dönüştürmeyi ve bu değeri artırmayı savunur.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 37,
+    "notePages": "48"
+  },
+  {
+    "question": "Which one below is a fundamental difficulty when calculating benefits and costs in a SCBA?",
+    "options": [
+      "Deciding whether engineering is a profession",
+      "Assigning monetary values to non-market goods",
+      "Determining the structure of the NSPE code",
+      "Finding the market price of standard construction materials in every case"
+    ],
+    "answer": 1,
+    "hint": "İnsan hayatı, çevre ve benzeri piyasa fiyatı olmayan değerleri parasal olarak değerlendirmek temel güçlüklerden biridir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 38,
+    "notePages": "48, 49, 51"
+  },
+  {
+    "question": "Can a CBA be performed after a project has already started?",
+    "options": [
+      "No, it can only be performed after the project is completed.",
+      "No, it can only be performed before the project starts.",
+      "Yes, to determine whether a specific change such as risk mitigation is justified.",
+      "Yes, but only to calculate warranty expenses."
+    ],
+    "answer": 2,
+    "hint": "CBA genelde başlangıçta yapılır ancak proje sürerken belirli değişikliklerin gerekçesini değerlendirmek için de kullanılabilir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 39,
+    "notePages": "50"
+  },
+  {
+    "question": "Which one of the following is NOT an objection against CBAs in the framework discussed in the lectures?",
+    "options": [
+      "Future consequences may be difficult to predict.",
+      "Important consequences may be excluded from the scope of the analysis.",
+      "Non-market goods may be assigned controversial monetary values.",
+      "They allow comparison of costs and benefits of alternative projects."
+    ],
+    "answer": 3,
+    "hint": "Alternatiflerin karşılaştırılması CBA’nın bir kullanım amacıdır. Gelecek tahminleri, parasallaştırma ve kapsam eksikleri ise eleştiri nedenleridir.",
+    "origin": "ai_authored",
+    "exam": "final",
+    "questionNumber": 40,
+    "notePages": "47–50"
   }
 ];
